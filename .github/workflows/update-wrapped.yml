@@ -22,7 +22,6 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
-          WRAPPED_YEAR: ${{ github.event.inputs.year || '' }}
         run: python wrapped/generate.py
       - name: Commit updated card
         run: |
