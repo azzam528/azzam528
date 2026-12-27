@@ -1,0 +1,49 @@
+name: GitHub Wrapped
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "wrapped/**"
+      - "!wrapped/cards/**"
+      - ".github/workflows/wrapped.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wrapped
+  cancel-in-progress: true
+
+jobs:
+  wrapped:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: wrapped/package-lock.json
+      - name: Install dependencies
+        working-directory: wrapped
+        run: npm ci --no-audit --no-fund
+      - name: Generate GitHub Wrapped cards
+        working-directory: wrapped
+        env:
+          GITHUB_TOKEN: ${{ secrets.WRAPPED_TOKEN || github.token }}
+        run: node generate.mjs
+      - name: Commit generated cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+users.noreply.github.com"
+          git add wrapped/cards
+          if git diff --cached --quiet; then
+            echo "No Wrapped changes."
+            exit 0
+          fi
+          git commit -m "chore: refresh GitHub Wrapped cards"
+          git push
