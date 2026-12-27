@@ -273,7 +273,7 @@ function demoData({ year, from, to }) {
         repo("tehc-erp", 188, "Go", [["Go", 900], ["TypeScript", 300]]),
         repo("secret-thing", 160, "Python", [["Python", 1000]], true),
         repo("magic-8-ball", 97, "C++", [["C++", 700]]),
-        repo("gedearyarp", 41, "JavaScript", [["JavaScript", 500]]),
+        repo("azzam528", 41, "JavaScript", [["JavaScript", 500]]),
         repo("habita-space", 33, "TypeScript", [["TypeScript", 600], ["Rust", 200]]),
       ],
     },
