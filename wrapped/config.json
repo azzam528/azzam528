@@ -4,25 +4,8 @@
   "tagline": "Backend engineering · Networking · Cloud & DevOps",
   "year": 2026,
   "career": [
-    {
-      "name": "Polman Bandung",
-      "role": "Industrial Informatics Engineering",
-      "period": "2024 to now"
-    },
-    {
-      "name": "KMIPN VIII",
-      "role": "National 2nd Place",
-      "period": "2026"
-    },
-    {
-      "name": "LKS IT Network",
-      "role": "1st Place",
-      "period": "2024"
-    },
-    {
-      "name": "LKS IT Software",
-      "role": "2nd Place",
-      "period": "2023"
-    }
+    {"name": "KMIPN VIII", "role": "2nd Place · National", "period": "2026"},
+    {"name": "LKS IT Network System Administration", "role": "1st Place", "period": "2024"},
+    {"name": "LKS IT Software Solution for Business", "role": "2nd Place", "period": "2023"}
   ]
 }
