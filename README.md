@@ -13,7 +13,7 @@
 **Muhamad Abdulloh Azzam**  
 Backend Developer · Networking Enthusiast · Aspiring DevOps Engineer
 
-[GitHub](https://github.com/azzam528) · [Repositories](https://github.com/azzam528?tab=repositories)
+[GitHub](https://github.com/zamabd) · [Repositories](https://github.com/zamabd?tab=repositories)
 
 </div>
 
